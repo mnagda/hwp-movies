@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hagedorn wavepacket movies</title>
+  <meta name="description" content="Movies of Hagedorn wavepacket dynamics for the SVL fluorescence of GeF2, with and without perturbative corrections to the initial state.">
+  <style>
+    :root {
+      --bg: #ffffff; --fg: #1d1d1f; --muted: #5f6368; --accent: #1a5ec4; --card: #f4f6fa; --rule: #dde3ee;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #121417; --fg: #e8eaed; --muted: #a0a4ab; --accent: #7aa7ff; --card: #1c2027; --rule: #2c323c; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg);
+           font: 17px/1.55 "Latin Modern Roman", "CMU Serif", Georgia, serif; }
+    main { max-width: 960px; margin: 0 auto; padding: 32px 16px 48px; }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 0.3em; color: var(--accent); }
+    .poster { margin: 0 0 0.2em; font-style: italic; }
+    .authors, .footer { color: var(--muted); margin: 0; }
+    .intro { margin: 1.4em 0 2em; padding: 1em 1.2em; background: var(--card); border-left: 4px solid var(--accent);
+             border-radius: 6px; }
+    section { margin: 0 0 2.2em; }
+    h2 { font-size: 1.25rem; margin: 0 0 0.5em; }
+    video { width: 100%; height: auto; display: block; border-radius: 6px; background: #fff; }
+    .caption { color: var(--muted); font-size: 0.95rem; margin: 0.5em 0 0; }
+    hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5em 0 1.2em; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Hagedorn wavepacket movies</h1>
+  <p class="poster">Including initial-state anharmonicity in vibronic spectra via single-trajectory semiclassical Hagedorn
+    wavepacket dynamics</p>
+  <p class="authors">Manas Nagda, Michele Gandolfi, and Jiří Vaníček &middot; Laboratory of Theoretical Physical
+    Chemistry, EPFL &middot; poster at ICQD</p>
+
+  <div class="intro">
+    Single vibronic level fluorescence of GeF<sub>2</sub>: the initial vibrational state evolves on the ground electronic
+    state with local harmonic Hagedorn wavepacket dynamics, from 0 to 484&nbsp;fs. The movies show densities in the
+    initial-state mass-weighted normal-mode coordinates: bend (horizontal) and symmetric stretch (vertical), with the
+    antisymmetric stretch at zero.
+  </div>
+
+  <section>
+    <h2>GeF<sub>2</sub>, 1<sup>1</sup>2<sup>1</sup>: Hagedorn function |φ<sub>K</sub><sup>(0)</sup>(t)|<sup>2</sup></h2>
+    <video controls playsinline loop muted preload="metadata" poster="videos/GeF2_1121_zeroth_order.jpg">
+      <source src="videos/GeF2_1121_zeroth_order.mp4" type="video/mp4">
+    </video>
+    <p class="caption">Harmonic initial state, a single Hagedorn function.</p>
+  </section>
+
+  <section>
+    <h2>GeF<sub>2</sub>, 1<sup>1</sup>2<sup>1</sup>: corrected wavepacket |ψ<sub>K</sub>(t)|<sup>2</sup></h2>
+    <video controls playsinline loop muted preload="metadata" poster="videos/GeF2_1121_vpt2.jpg">
+      <source src="videos/GeF2_1121_vpt2.mp4" type="video/mp4">
+    </video>
+    <p class="caption">Initial state corrected by second-order vibrational perturbation theory (VPT2); same trajectory,
+      same colour scale as above.</p>
+  </section>
+
+  <section>
+    <h2>GeF<sub>2</sub>, 1<sup>1</sup>2<sup>1</sup>: difference |ψ<sub>K</sub>(t)|<sup>2</sup> − |φ<sub>K</sub><sup>(0)</sup>(t)|<sup>2</sup></h2>
+    <video controls playsinline loop muted preload="metadata" poster="videos/GeF2_1121_difference.jpg">
+      <source src="videos/GeF2_1121_difference.mp4" type="video/mp4">
+    </video>
+    <p class="caption">In % of the largest |φ<sub>K</sub><sup>(0)</sup>|<sup>2</sup> of the movie: orange where the
+      correction adds density, purple where it removes it.</p>
+  </section>
+
+  <section>
+    <h2>GeF<sub>2</sub>, 2<sup>4</sup>: difference |ψ<sub>K</sub>(t)|<sup>2</sup> − |φ<sub>K</sub><sup>(0)</sup>(t)|<sup>2</sup></h2>
+    <video controls playsinline loop muted preload="metadata" poster="videos/GeF2_24_difference.jpg">
+      <source src="videos/GeF2_24_difference.mp4" type="video/mp4">
+    </video>
+    <p class="caption">The same for four quanta in the bend.</p>
+  </section>
+
+  <hr>
+  <p class="footer">Contact: <a href="mailto:manas.nagda@epfl.ch">manas.nagda@epfl.ch</a> &middot;
+    <a href="https://lcpt.epfl.ch">lcpt.epfl.ch</a></p>
+</main>
+</body>
+</html>
